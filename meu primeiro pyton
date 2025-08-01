@@ -1,0 +1,8 @@
+  File "main.py", line 7
+    print("minha media e:",(nota1+nota2+nota3)\3)
+                                                ^
+SyntaxError: unexpected character after line continuation character
+
+
+** Process exited - Return Code: 1 **
+Press Enter to exit terminal
